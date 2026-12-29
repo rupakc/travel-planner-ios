@@ -44,7 +44,7 @@ targets:
     info:
       path: App/Info.plist
       properties:
-        CFBundleDisplayName: Voyager
+        CFBundleDisplayName: Argonaut
         CFBundleDevelopmentRegion: en
         CFBundleLocalizations: [en, es, de, fr, hi, zh-Hans, bn]
         CFBundleShortVersionString: $(MARKETING_VERSION)
