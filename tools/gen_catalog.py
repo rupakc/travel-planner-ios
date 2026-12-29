@@ -43,7 +43,7 @@ KEYWORDS = frozenset(
 UNUSABLE = frozenset({"self", "Type", "Protocol"})
 
 INFO_PLIST_KEYS = {"location": "NSLocationWhenInUseUsageDescription"}
-DISPLAY_NAME = "Voyager"
+DISPLAY_NAME = "Argonaut"
 
 LOCALIZABLE = Path("Packages/VoyagerKit/Sources/L10n/Resources/Localizable.xcstrings")
 KEYS_SWIFT = Path("Packages/VoyagerKit/Sources/L10n/Generated/Keys.swift")

@@ -7894,43 +7894,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ আপনার সম্পর্কে যা আছে তার একটি কপি ডাউনলোড করুন, অথবা আপনার অ্যাকাউন্ট চিরতরে মুছে দিন।"
+            "value" : "Argonaut-এ আপনার সম্পর্কে যা আছে তার একটি কপি ডাউনলোড করুন, অথবা আপনার অ্যাকাউন্ট চিরতরে মুছে দিন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lade eine Kopie aller bei Voyager über dich gespeicherten Daten herunter oder lösche dein Konto endgültig."
+            "value" : "Lade eine Kopie aller bei Argonaut über dich gespeicherten Daten herunter oder lösche dein Konto endgültig."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Download a copy of everything Voyager holds about you, or delete your account for good."
+            "value" : "Download a copy of everything Argonaut holds about you, or delete your account for good."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Descarga una copia de todo lo que Voyager guarda sobre ti o elimina tu cuenta definitivamente."
+            "value" : "Descarga una copia de todo lo que Argonaut guarda sobre ti o elimina tu cuenta definitivamente."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Téléchargez une copie de tout ce que Voyager conserve sur vous, ou supprimez définitivement votre compte."
+            "value" : "Téléchargez une copie de tout ce que Argonaut conserve sur vous, ou supprimez définitivement votre compte."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager के पास आपके बारे में जो कुछ भी है उसकी कॉपी डाउनलोड करें, या अपना खाता हमेशा के लिए हटाएँ।"
+            "value" : "Argonaut के पास आपके बारे में जो कुछ भी है उसकी कॉपी डाउनलोड करें, या अपना खाता हमेशा के लिए हटाएँ।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "下载 Voyager 保存的关于你的全部数据副本，或永久删除你的账户。"
+            "value" : "下载 Argonaut 保存的关于你的全部数据副本，或永久删除你的账户。"
           }
         }
       }
@@ -13459,43 +13459,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "দাম কমলে Voyager কীভাবে ও কখন আপনাকে জানাবে তা বেছে নিন। অ্যাপের ভেতরের অ্যালার্ট সবসময় সংরক্ষিত থাকে।"
+            "value" : "দাম কমলে Argonaut কীভাবে ও কখন আপনাকে জানাবে তা বেছে নিন। অ্যাপের ভেতরের অ্যালার্ট সবসময় সংরক্ষিত থাকে।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lege fest, wie und wann Voyager dich über Preissenkungen informiert. Alarme in der App bleiben immer erhalten."
+            "value" : "Lege fest, wie und wann Argonaut dich über Preissenkungen informiert. Alarme in der App bleiben immer erhalten."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose how and when Voyager tells you about price drops. In-app alerts are always kept."
+            "value" : "Choose how and when Argonaut tells you about price drops. In-app alerts are always kept."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige cómo y cuándo te avisa Voyager de las bajadas de precio. Las alertas dentro de la app siempre se guardan."
+            "value" : "Elige cómo y cuándo te avisa Argonaut de las bajadas de precio. Las alertas dentro de la app siempre se guardan."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez comment et quand Voyager vous prévient des baisses de prix. Les alertes dans l’app sont toujours conservées."
+            "value" : "Choisissez comment et quand Argonaut vous prévient des baisses de prix. Les alertes dans l’app sont toujours conservées."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "चुनें कि Voyager कीमत गिरने की जानकारी आपको कैसे और कब दे। ऐप के अंदर के अलर्ट हमेशा सहेजे जाते हैं।"
+            "value" : "चुनें कि Argonaut कीमत गिरने की जानकारी आपको कैसे और कब दे। ऐप के अंदर के अलर्ट हमेशा सहेजे जाते हैं।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择 Voyager 何时、以何种方式通知你降价。应用内提醒始终会保留。"
+            "value" : "选择 Argonaut 何时、以何种方式通知你降价。应用内提醒始终会保留。"
           }
         }
       }
@@ -19955,43 +19955,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager অন্য উইন্ডোতে খোলা থাকলে দাম কমলে আপনার ব্রাউজার ছোট অ্যালার্ট দেখাতে পারে। এটি যেকোনো সময় ব্রাউজারে বদলাতে পারবেন।"
+            "value" : "Argonaut অন্য উইন্ডোতে খোলা থাকলে দাম কমলে আপনার ব্রাউজার ছোট অ্যালার্ট দেখাতে পারে। এটি যেকোনো সময় ব্রাউজারে বদলাতে পারবেন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Solange Voyager in einem anderen Fenster geöffnet ist, kann dein Browser bei einem Preisrückgang einen kleinen Hinweis anzeigen. Du kannst das jederzeit im Browser ändern."
+            "value" : "Solange Argonaut in einem anderen Fenster geöffnet ist, kann dein Browser bei einem Preisrückgang einen kleinen Hinweis anzeigen. Du kannst das jederzeit im Browser ändern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While Voyager is open in another window, your browser can show a small alert when a price drops. You can change this in your browser any time."
+            "value" : "While Argonaut is open in another window, your browser can show a small alert when a price drops. You can change this in your browser any time."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mientras Voyager esté abierto en otra ventana, tu navegador puede mostrar un aviso breve cuando baje un precio. Puedes cambiarlo en tu navegador cuando quieras."
+            "value" : "Mientras Argonaut esté abierto en otra ventana, tu navegador puede mostrar un aviso breve cuando baje un precio. Puedes cambiarlo en tu navegador cuando quieras."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tant que Voyager est ouvert dans une autre fenêtre, votre navigateur peut afficher une petite alerte quand un prix baisse. Vous pouvez le modifier à tout moment dans votre navigateur."
+            "value" : "Tant que Argonaut est ouvert dans une autre fenêtre, votre navigateur peut afficher une petite alerte quand un prix baisse. Vous pouvez le modifier à tout moment dans votre navigateur."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "जब Voyager किसी दूसरी विंडो में खुला हो, तब कीमत गिरने पर आपका ब्राउज़र एक छोटा अलर्ट दिखा सकता है। इसे आप कभी भी ब्राउज़र में बदल सकते हैं।"
+            "value" : "जब Argonaut किसी दूसरी विंडो में खुला हो, तब कीमत गिरने पर आपका ब्राउज़र एक छोटा अलर्ट दिखा सकता है। इसे आप कभी भी ब्राउज़र में बदल सकते हैं।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当 Voyager 在另一个窗口中打开时，价格下降后浏览器可以弹出一条小提醒。你随时可以在浏览器中更改。"
+            "value" : "当 Argonaut 在另一个窗口中打开时，价格下降后浏览器可以弹出一条小提醒。你随时可以在浏览器中更改。"
           }
         }
       }
@@ -40846,43 +40846,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager চ্যাট"
+            "value" : "Argonaut চ্যাট"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager Chat"
+            "value" : "Argonaut Chat"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager Chat"
+            "value" : "Argonaut Chat"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager Chat"
+            "value" : "Argonaut Chat"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager Chat"
+            "value" : "Argonaut Chat"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager चैट"
+            "value" : "Argonaut चैट"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager 聊天"
+            "value" : "Argonaut 聊天"
           }
         }
       }
@@ -44729,43 +44729,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager হোম"
+            "value" : "Argonaut হোম"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-Startseite"
+            "value" : "Argonaut-Startseite"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager home"
+            "value" : "Argonaut home"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inicio de Voyager"
+            "value" : "Inicio de Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Accueil Voyager"
+            "value" : "Accueil Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager होम"
+            "value" : "Argonaut होम"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager 首页"
+            "value" : "Argonaut 首页"
           }
         }
       }
@@ -69040,43 +69040,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "আমরা Voyager-এ পৌঁছাতে পারিনি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
+            "value" : "আমরা Argonaut-এ পৌঁছাতে পারিনি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wir konnten Voyager nicht erreichen. Prüfe deine Verbindung und versuche es erneut."
+            "value" : "Wir konnten Argonaut nicht erreichen. Prüfe deine Verbindung und versuche es erneut."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "We couldn’t reach Voyager. Check your connection and try again."
+            "value" : "We couldn’t reach Argonaut. Check your connection and try again."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No pudimos conectar con Voyager. Comprueba tu conexión e inténtalo de nuevo."
+            "value" : "No pudimos conectar con Argonaut. Comprueba tu conexión e inténtalo de nuevo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Impossible de joindre Voyager. Vérifiez votre connexion et réessayez."
+            "value" : "Impossible de joindre Argonaut. Vérifiez votre connexion et réessayez."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "हम Voyager तक नहीं पहुँच सके। अपना कनेक्शन जाँचें और फिर कोशिश करें।"
+            "value" : "हम Argonaut तक नहीं पहुँच सके। अपना कनेक्शन जाँचें और फिर कोशिश करें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法连接到 Voyager。请检查网络后重试。"
+            "value" : "无法连接到 Argonaut。请检查网络后重试。"
           }
         }
       }
@@ -69811,43 +69811,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এর জন্য অবস্থানের অনুমতি বন্ধ আছে। ব্রাউজারের সেটিংসে এই সাইটের জন্য অবস্থান অনুমতি দিন, তারপর আবার চেষ্টা করুন।"
+            "value" : "Argonaut-এর জন্য অবস্থানের অনুমতি বন্ধ আছে। ব্রাউজারের সেটিংসে এই সাইটের জন্য অবস্থান অনুমতি দিন, তারপর আবার চেষ্টা করুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Standortzugriff ist für Voyager ausgeschaltet. Erlaube den Standort für diese Website in den Browsereinstellungen und versuche es erneut."
+            "value" : "Der Standortzugriff ist für Argonaut ausgeschaltet. Erlaube den Standort für diese Website in den Browsereinstellungen und versuche es erneut."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Location access is turned off for Voyager. Allow location for this site in your browser’s settings, then try again."
+            "value" : "Location access is turned off for Argonaut. Allow location for this site in your browser’s settings, then try again."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El acceso a la ubicación está desactivado para Voyager. Permite la ubicación para este sitio en los ajustes del navegador y vuelve a intentarlo."
+            "value" : "El acceso a la ubicación está desactivado para Argonaut. Permite la ubicación para este sitio en los ajustes del navegador y vuelve a intentarlo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’accès à la position est désactivé pour Voyager. Autorisez la localisation pour ce site dans les réglages de votre navigateur, puis réessayez."
+            "value" : "L’accès à la position est désactivé pour Argonaut. Autorisez la localisation pour ce site dans les réglages de votre navigateur, puis réessayez."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager के लिए लोकेशन एक्सेस बंद है। अपने ब्राउज़र की सेटिंग में इस साइट के लिए लोकेशन की अनुमति दें, फिर दोबारा कोशिश करें।"
+            "value" : "Argonaut के लिए लोकेशन एक्सेस बंद है। अपने ब्राउज़र की सेटिंग में इस साइट के लिए लोकेशन की अनुमति दें, फिर दोबारा कोशिश करें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已关闭 Voyager 的位置访问权限。请在浏览器设置中允许此网站使用位置信息，然后重试。"
+            "value" : "已关闭 Argonaut 的位置访问权限。请在浏览器设置中允许此网站使用位置信息，然后重试。"
           }
         }
       }
@@ -73262,43 +73262,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✈ Voyager ভ্রমণ"
+            "value" : "✈ Argonaut ভ্রমণ"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✈ Voyager-Reise"
+            "value" : "✈ Argonaut-Reise"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✈ Voyager Trip"
+            "value" : "✈ Argonaut Trip"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✈ Viaje con Voyager"
+            "value" : "✈ Viaje con Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✈ Voyage Voyager"
+            "value" : "✈ Voyage Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✈ Voyager यात्रा"
+            "value" : "✈ Argonaut यात्रा"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "✈ Voyager 行程"
+            "value" : "✈ Argonaut 行程"
           }
         }
       }
@@ -75989,43 +75989,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager আপনার অবস্থান শুধু তখনই ব্যবহার করে যখন আপনি “আমার কাছাকাছি” ব্যবহার করেন, আপনার আশপাশের জায়গা দেখানোর জন্য। এটি কখনও সংরক্ষণ করা হয় না।"
+            "value" : "Argonaut আপনার অবস্থান শুধু তখনই ব্যবহার করে যখন আপনি “আমার কাছাকাছি” ব্যবহার করেন, আপনার আশপাশের জায়গা দেখানোর জন্য। এটি কখনও সংরক্ষণ করা হয় না।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager nutzt deinen Standort nur, solange du „In der Nähe“ verwendest, um Orte in deiner Umgebung anzuzeigen. Er wird nie gespeichert."
+            "value" : "Argonaut nutzt deinen Standort nur, solange du „In der Nähe“ verwendest, um Orte in deiner Umgebung anzuzeigen. Er wird nie gespeichert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager uses your location only while you use Near me, to show places around you. It is never stored."
+            "value" : "Argonaut uses your location only while you use Near me, to show places around you. It is never stored."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager usa tu ubicación solo mientras usas Cerca de mí, para mostrarte lugares a tu alrededor. Nunca se guarda."
+            "value" : "Argonaut usa tu ubicación solo mientras usas Cerca de mí, para mostrarte lugares a tu alrededor. Nunca se guarda."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager utilise votre position uniquement pendant que vous utilisez Près de moi, pour afficher les lieux autour de vous. Elle n'est jamais enregistrée."
+            "value" : "Argonaut utilise votre position uniquement pendant que vous utilisez Près de moi, pour afficher les lieux autour de vous. Elle n'est jamais enregistrée."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager आपकी लोकेशन का उपयोग केवल तब करता है जब आप आस-पास का उपयोग करते हैं, ताकि आपके आसपास की जगहें दिखा सके। इसे कभी सहेजा नहीं जाता।"
+            "value" : "Argonaut आपकी लोकेशन का उपयोग केवल तब करता है जब आप आस-पास का उपयोग करते हैं, ताकि आपके आसपास की जगहें दिखा सके। इसे कभी सहेजा नहीं जाता।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager 仅在你使用“附近”功能时使用你的位置，以显示你周围的地点。位置信息不会被存储。"
+            "value" : "Argonaut 仅在你使用“附近”功能时使用你的位置，以显示你周围的地点。位置信息不会被存储。"
           }
         }
       }
@@ -76083,43 +76083,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "পরামর্শ দেখতে আপনার ভ্রমণের কোনো জায়গার কাছে Voyager খুলুন।"
+            "value" : "পরামর্শ দেখতে আপনার ভ্রমণের কোনো জায়গার কাছে Argonaut খুলুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öffne Voyager in der Nähe eines Ortes deiner Reise, um Vorschläge zu sehen."
+            "value" : "Öffne Argonaut in der Nähe eines Ortes deiner Reise, um Vorschläge zu sehen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Voyager near a place on your trip to see suggestions."
+            "value" : "Open Argonaut near a place on your trip to see suggestions."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abre Voyager cerca de un lugar de tu viaje para ver sugerencias."
+            "value" : "Abre Argonaut cerca de un lugar de tu viaje para ver sugerencias."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvrez Voyager près d'un lieu de votre voyage pour voir des suggestions."
+            "value" : "Ouvrez Argonaut près d'un lieu de votre voyage pour voir des suggestions."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "सुझाव देखने के लिए अपनी यात्रा की किसी जगह के पास Voyager खोलें।"
+            "value" : "सुझाव देखने के लिए अपनी यात्रा की किसी जगह के पास Argonaut खोलें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在旅行地点附近打开 Voyager 即可查看推荐。"
+            "value" : "在旅行地点附近打开 Argonaut 即可查看推荐。"
           }
         }
       }
@@ -76177,43 +76177,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এর নোটিফিকেশন বন্ধ আছে। রিমাইন্ডার ও দামের অ্যালার্ট পেতে সেটিংসে চালু করুন।"
+            "value" : "Argonaut-এর নোটিফিকেশন বন্ধ আছে। রিমাইন্ডার ও দামের অ্যালার্ট পেতে সেটিংসে চালু করুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mitteilungen sind für Voyager ausgeschaltet. Schalte sie in den Einstellungen ein, um Erinnerungen und Preisalarme zu erhalten."
+            "value" : "Mitteilungen sind für Argonaut ausgeschaltet. Schalte sie in den Einstellungen ein, um Erinnerungen und Preisalarme zu erhalten."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notifications are turned off for Voyager. Turn them on in Settings to get reminders and price alerts."
+            "value" : "Notifications are turned off for Argonaut. Turn them on in Settings to get reminders and price alerts."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las notificaciones de Voyager están desactivadas. Actívalas en Ajustes para recibir recordatorios y alertas de precio."
+            "value" : "Las notificaciones de Argonaut están desactivadas. Actívalas en Ajustes para recibir recordatorios y alertas de precio."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les notifications sont désactivées pour Voyager. Activez-les dans les Réglages pour recevoir des rappels et des alertes de prix."
+            "value" : "Les notifications sont désactivées pour Argonaut. Activez-les dans les Réglages pour recevoir des rappels et des alertes de prix."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager के लिए सूचनाएँ बंद हैं। रिमाइंडर और कीमत के अलर्ट पाने के लिए उन्हें सेटिंग में चालू करें।"
+            "value" : "Argonaut के लिए सूचनाएँ बंद हैं। रिमाइंडर और कीमत के अलर्ट पाने के लिए उन्हें सेटिंग में चालू करें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager 的通知已关闭。请在设置中开启，以接收提醒和价格提醒。"
+            "value" : "Argonaut 的通知已关闭。请在设置中开启，以接收提醒和价格提醒。"
           }
         }
       }
@@ -76365,43 +76365,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager আপনার অবস্থান শুধু তখনই ব্যবহার করে যখন আপনি “আমার কাছাকাছি” ব্যবহার করেন, আপনার আশপাশের জায়গা দেখানোর জন্য। এটি কখনও সংরক্ষণ করা হয় না।"
+            "value" : "Argonaut আপনার অবস্থান শুধু তখনই ব্যবহার করে যখন আপনি “আমার কাছাকাছি” ব্যবহার করেন, আপনার আশপাশের জায়গা দেখানোর জন্য। এটি কখনও সংরক্ষণ করা হয় না।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager nutzt deinen Standort nur, solange du „In der Nähe“ verwendest, um Orte in deiner Umgebung anzuzeigen. Er wird nie gespeichert."
+            "value" : "Argonaut nutzt deinen Standort nur, solange du „In der Nähe“ verwendest, um Orte in deiner Umgebung anzuzeigen. Er wird nie gespeichert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager uses your location only while you use Near me, to show places around you. It is never stored."
+            "value" : "Argonaut uses your location only while you use Near me, to show places around you. It is never stored."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager usa tu ubicación solo mientras usas Cerca de mí, para mostrarte lugares a tu alrededor. Nunca se guarda."
+            "value" : "Argonaut usa tu ubicación solo mientras usas Cerca de mí, para mostrarte lugares a tu alrededor. Nunca se guarda."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager utilise votre position uniquement pendant que vous utilisez Près de moi, pour afficher les lieux autour de vous. Elle n'est jamais enregistrée."
+            "value" : "Argonaut utilise votre position uniquement pendant que vous utilisez Près de moi, pour afficher les lieux autour de vous. Elle n'est jamais enregistrée."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager आपकी लोकेशन का उपयोग केवल तब करता है जब आप आस-पास का उपयोग करते हैं, ताकि आपके आसपास की जगहें दिखा सके। इसे कभी सहेजा नहीं जाता।"
+            "value" : "Argonaut आपकी लोकेशन का उपयोग केवल तब करता है जब आप आस-पास का उपयोग करते हैं, ताकि आपके आसपास की जगहें दिखा सके। इसे कभी सहेजा नहीं जाता।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager 仅在你使用“附近”功能时使用你的位置，以显示你周围的地点。位置信息不会被存储。"
+            "value" : "Argonaut 仅在你使用“附近”功能时使用你的位置，以显示你周围的地点。位置信息不会被存储。"
           }
         }
       }
@@ -76741,43 +76741,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ আজকের পরিকল্পনা দেখুন।"
+            "value" : "Argonaut-এ আজকের পরিকল্পনা দেখুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sieh dir den heutigen Plan in Voyager an."
+            "value" : "Sieh dir den heutigen Plan in Argonaut an."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "See today's plan in Voyager."
+            "value" : "See today's plan in Argonaut."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Consulta el plan de hoy en Voyager."
+            "value" : "Consulta el plan de hoy en Argonaut."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Consultez le programme du jour dans Voyager."
+            "value" : "Consultez le programme du jour dans Argonaut."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager में आज की योजना देखें।"
+            "value" : "Argonaut में आज की योजना देखें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Voyager 中查看今天的计划。"
+            "value" : "在 Argonaut 中查看今天的计划。"
           }
         }
       }
@@ -77352,43 +77352,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager সার্ভারের ঠিকানা, যেমন http://127.0.0.1:8001"
+            "value" : "Argonaut সার্ভারের ঠিকানা, যেমন http://127.0.0.1:8001"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adresse des Voyager-Servers, zum Beispiel http://127.0.0.1:8001"
+            "value" : "Adresse des Argonaut-Servers, zum Beispiel http://127.0.0.1:8001"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Address of the Voyager server, for example http://127.0.0.1:8001"
+            "value" : "Address of the Argonaut server, for example http://127.0.0.1:8001"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dirección del servidor de Voyager, por ejemplo http://127.0.0.1:8001"
+            "value" : "Dirección del servidor de Argonaut, por ejemplo http://127.0.0.1:8001"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adresse du serveur Voyager, par exemple http://127.0.0.1:8001"
+            "value" : "Adresse du serveur Argonaut, par exemple http://127.0.0.1:8001"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager सर्वर का पता, जैसे http://127.0.0.1:8001"
+            "value" : "Argonaut सर्वर का पता, जैसे http://127.0.0.1:8001"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager 服务器地址，例如 http://127.0.0.1:8001"
+            "value" : "Argonaut 服务器地址，例如 http://127.0.0.1:8001"
           }
         }
       }
@@ -78480,43 +78480,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "এটি Voyager-এর শেয়ার লিংক বলে মনে হচ্ছে না।"
+            "value" : "এটি Argonaut-এর শেয়ার লিংক বলে মনে হচ্ছে না।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das sieht nicht nach einem Voyager-Link zum Teilen aus."
+            "value" : "Das sieht nicht nach einem Argonaut-Link zum Teilen aus."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "That doesn't look like a Voyager share link."
+            "value" : "That doesn't look like a Argonaut share link."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eso no parece un enlace compartido de Voyager."
+            "value" : "Eso no parece un enlace compartido de Argonaut."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce lien ne ressemble pas à un lien de partage Voyager."
+            "value" : "Ce lien ne ressemble pas à un lien de partage Argonaut."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "यह Voyager का शेयर लिंक नहीं लगता।"
+            "value" : "यह Argonaut का शेयर लिंक नहीं लगता।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这看起来不是 Voyager 分享链接。"
+            "value" : "这看起来不是 Argonaut 分享链接。"
           }
         }
       }
@@ -78574,43 +78574,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এর লিংক পেস্ট করুন"
+            "value" : "Argonaut-এর লিংক পেস্ট করুন"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Füge einen Voyager-Link ein"
+            "value" : "Füge einen Argonaut-Link ein"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Paste a Voyager link"
+            "value" : "Paste a Argonaut link"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pega un enlace de Voyager"
+            "value" : "Pega un enlace de Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collez un lien Voyager"
+            "value" : "Collez un lien Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager का लिंक पेस्ट करें"
+            "value" : "Argonaut का लिंक पेस्ट करें"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "粘贴 Voyager 链接"
+            "value" : "粘贴 Argonaut 链接"
           }
         }
       }
@@ -81488,43 +81488,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager আপনাকে কী কী পাঠাতে পারবে তা বেছে নিন। এই সেটিংস আপনার অ্যাকাউন্টের সঙ্গে সব ডিভাইসে প্রযোজ্য।"
+            "value" : "Argonaut আপনাকে কী কী পাঠাতে পারবে তা বেছে নিন। এই সেটিংস আপনার অ্যাকাউন্টের সঙ্গে সব ডিভাইসে প্রযোজ্য।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lege fest, was Voyager dir schicken darf. Diese Einstellungen gelten für dein Konto auf allen Geräten."
+            "value" : "Lege fest, was Argonaut dir schicken darf. Diese Einstellungen gelten für dein Konto auf allen Geräten."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose what Voyager may send you. These settings follow your account on every device."
+            "value" : "Choose what Argonaut may send you. These settings follow your account on every device."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige qué puede enviarte Voyager. Estos ajustes acompañan a tu cuenta en todos tus dispositivos."
+            "value" : "Elige qué puede enviarte Argonaut. Estos ajustes acompañan a tu cuenta en todos tus dispositivos."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez ce que Voyager peut vous envoyer. Ces réglages suivent votre compte sur tous vos appareils."
+            "value" : "Choisissez ce que Argonaut peut vous envoyer. Ces réglages suivent votre compte sur tous vos appareils."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "चुनें कि Voyager आपको क्या भेज सकता है। ये सेटिंग आपके खाते के साथ सभी डिवाइस पर लागू रहती हैं।"
+            "value" : "चुनें कि Argonaut आपको क्या भेज सकता है। ये सेटिंग आपके खाते के साथ सभी डिवाइस पर लागू रहती हैं।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择 Voyager 可以向你发送哪些内容。这些设置会随你的账户同步到所有设备。"
+            "value" : "选择 Argonaut 可以向你发送哪些内容。这些设置会随你的账户同步到所有设备。"
           }
         }
       }
@@ -81582,43 +81582,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "এই ডিভাইসে পুশ বিজ্ঞপ্তি এখনও পাওয়া যায় না। পেতে Voyager অ্যাপ ইনস্টল করে সাইন ইন করুন; অ্যাপের ভেতরের বিজ্ঞপ্তি তবুও কাজ করে।"
+            "value" : "এই ডিভাইসে পুশ বিজ্ঞপ্তি এখনও পাওয়া যায় না। পেতে Argonaut অ্যাপ ইনস্টল করে সাইন ইন করুন; অ্যাপের ভেতরের বিজ্ঞপ্তি তবুও কাজ করে।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Push-Benachrichtigungen sind auf diesem Gerät noch nicht verfügbar. Installiere die Voyager-App und melde dich an, um sie zu erhalten; Benachrichtigungen in der App funktionieren weiterhin."
+            "value" : "Push-Benachrichtigungen sind auf diesem Gerät noch nicht verfügbar. Installiere die Argonaut-App und melde dich an, um sie zu erhalten; Benachrichtigungen in der App funktionieren weiterhin."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Push notifications are not available on this device yet. Install the Voyager app and sign in to receive them; in-app notifications still work."
+            "value" : "Push notifications are not available on this device yet. Install the Argonaut app and sign in to receive them; in-app notifications still work."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las notificaciones push aún no están disponibles en este dispositivo. Instala la app de Voyager e inicia sesión para recibirlas; las notificaciones dentro de la app siguen funcionando."
+            "value" : "Las notificaciones push aún no están disponibles en este dispositivo. Instala la app de Argonaut e inicia sesión para recibirlas; las notificaciones dentro de la app siguen funcionando."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les notifications push ne sont pas encore disponibles sur cet appareil. Installez l'application Voyager et connectez-vous pour les recevoir ; les notifications dans l'application fonctionnent toujours."
+            "value" : "Les notifications push ne sont pas encore disponibles sur cet appareil. Installez l'application Argonaut et connectez-vous pour les recevoir ; les notifications dans l'application fonctionnent toujours."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "इस डिवाइस पर पुश सूचनाएँ अभी उपलब्ध नहीं हैं। उन्हें पाने के लिए Voyager ऐप इंस्टॉल करें और साइन इन करें; ऐप के अंदर की सूचनाएँ फिर भी काम करती हैं।"
+            "value" : "इस डिवाइस पर पुश सूचनाएँ अभी उपलब्ध नहीं हैं। उन्हें पाने के लिए Argonaut ऐप इंस्टॉल करें और साइन इन करें; ऐप के अंदर की सूचनाएँ फिर भी काम करती हैं।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此设备暂不支持推送通知。安装 Voyager 应用并登录即可接收;应用内通知仍可正常使用。"
+            "value" : "此设备暂不支持推送通知。安装 Argonaut 应用并登录即可接收;应用内通知仍可正常使用。"
           }
         }
       }
@@ -87166,43 +87166,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "একটি গন্তব্য খুঁজুন, অথবা Voyager-কে বলুন আপনাকে চমকে দিতে।"
+            "value" : "একটি গন্তব্য খুঁজুন, অথবা Argonaut-কে বলুন আপনাকে চমকে দিতে।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suche nach einem Reiseziel oder lass dich von Voyager überraschen."
+            "value" : "Suche nach einem Reiseziel oder lass dich von Argonaut überraschen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Search for a destination, or ask Voyager to surprise you."
+            "value" : "Search for a destination, or ask Argonaut to surprise you."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Busca un destino o pide a Voyager que te sorprenda."
+            "value" : "Busca un destino o pide a Argonaut que te sorprenda."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Recherchez une destination ou demandez à Voyager de vous surprendre."
+            "value" : "Recherchez une destination ou demandez à Argonaut de vous surprendre."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "कोई गंतव्य खोजें, या Voyager से कहें कि वह आपको चौंका दे।"
+            "value" : "कोई गंतव्य खोजें, या Argonaut से कहें कि वह आपको चौंका दे।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "搜索目的地，或让 Voyager 给你一个惊喜。"
+            "value" : "搜索目的地，或让 Argonaut 给你一个惊喜。"
           }
         }
       }
@@ -87354,43 +87354,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ছয়টি ছোট প্রশ্ন Voyager-কে আপনার মতো করে সাজাবে। যেকোনো প্রশ্ন এড়িয়ে যেতে পারেন।"
+            "value" : "ছয়টি ছোট প্রশ্ন Argonaut-কে আপনার মতো করে সাজাবে। যেকোনো প্রশ্ন এড়িয়ে যেতে পারেন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sechs kurze Fragen passen Voyager an dich an. Du kannst jede überspringen."
+            "value" : "Sechs kurze Fragen passen Argonaut an dich an. Du kannst jede überspringen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Six quick questions tailor Voyager to you. You can skip any of them."
+            "value" : "Six quick questions tailor Argonaut to you. You can skip any of them."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seis preguntas rápidas adaptan Voyager a ti. Puedes omitir cualquiera."
+            "value" : "Seis preguntas rápidas adaptan Argonaut a ti. Puedes omitir cualquiera."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Six questions rapides adaptent Voyager à vous. Vous pouvez en passer n'importe laquelle."
+            "value" : "Six questions rapides adaptent Argonaut à vous. Vous pouvez en passer n'importe laquelle."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "छह छोटे सवाल Voyager को आपके अनुसार ढालते हैं। आप किसी को भी छोड़ सकते हैं।"
+            "value" : "छह छोटे सवाल Argonaut को आपके अनुसार ढालते हैं। आप किसी को भी छोड़ सकते हैं।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "六个简短问题，让 Voyager 更贴合你。任何一个都可以跳过。"
+            "value" : "六个简短问题，让 Argonaut 更贴合你。任何一个都可以跳过。"
           }
         }
       }
@@ -87589,43 +87589,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ স্বাগতম"
+            "value" : "Argonaut-এ স্বাগতম"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei Voyager"
+            "value" : "Willkommen bei Argonaut"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welcome to Voyager"
+            "value" : "Welcome to Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Te damos la bienvenida a Voyager"
+            "value" : "Te damos la bienvenida a Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bienvenue sur Voyager"
+            "value" : "Bienvenue sur Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager में आपका स्वागत है"
+            "value" : "Argonaut में आपका स्वागत है"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎使用 Voyager"
+            "value" : "欢迎使用 Argonaut"
           }
         }
       }
@@ -97310,43 +97310,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager দিয়ে প্ল্যান করা। দাম ও উপলব্ধতা আনুমানিক — বুক করার আগে নিশ্চিত করুন।"
+            "value" : "Argonaut দিয়ে প্ল্যান করা। দাম ও উপলব্ধতা আনুমানিক — বুক করার আগে নিশ্চিত করুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geplant mit Voyager. Preise und Verfügbarkeit sind Schätzungen – bitte vor der Buchung prüfen."
+            "value" : "Geplant mit Argonaut. Preise und Verfügbarkeit sind Schätzungen – bitte vor der Buchung prüfen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Planned with Voyager. Prices and availability are estimates — confirm before booking."
+            "value" : "Planned with Argonaut. Prices and availability are estimates — confirm before booking."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Planificado con Voyager. Los precios y la disponibilidad son estimaciones: confírmalos antes de reservar."
+            "value" : "Planificado con Argonaut. Los precios y la disponibilidad son estimaciones: confírmalos antes de reservar."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Planifié avec Voyager. Les prix et la disponibilité sont des estimations : confirmez avant de réserver."
+            "value" : "Planifié avec Argonaut. Les prix et la disponibilité sont des estimations : confirmez avant de réserver."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager के साथ बनाया गया प्लान। दाम और उपलब्धता अनुमान हैं — बुक करने से पहले पुष्टि करें।"
+            "value" : "Argonaut के साथ बनाया गया प्लान। दाम और उपलब्धता अनुमान हैं — बुक करने से पहले पुष्टि करें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "由 Voyager 规划。价格和可用性均为估算——预订前请确认。"
+            "value" : "由 Argonaut 规划。价格和可用性均为估算——预订前请确认。"
           }
         }
       }
@@ -111621,43 +111621,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager উন্নত করতে সাহায্য করুন"
+            "value" : "Argonaut উন্নত করতে সাহায্য করুন"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hilf mit, Voyager zu verbessern"
+            "value" : "Hilf mit, Argonaut zu verbessern"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Help improve Voyager"
+            "value" : "Help improve Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda a mejorar Voyager"
+            "value" : "Ayuda a mejorar Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aidez à améliorer Voyager"
+            "value" : "Aidez à améliorer Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager को बेहतर बनाने में मदद करें"
+            "value" : "Argonaut को बेहतर बनाने में मदद करें"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "帮助改进 Voyager"
+            "value" : "帮助改进 Argonaut"
           }
         }
       }
@@ -111903,43 +111903,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager উন্নত করতে সাহায্য করুন"
+            "value" : "Argonaut উন্নত করতে সাহায্য করুন"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hilf mit, Voyager zu verbessern"
+            "value" : "Hilf mit, Argonaut zu verbessern"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Help improve Voyager"
+            "value" : "Help improve Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda a mejorar Voyager"
+            "value" : "Ayuda a mejorar Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aidez à améliorer Voyager"
+            "value" : "Aidez à améliorer Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager को बेहतर बनाने में मदद करें"
+            "value" : "Argonaut को बेहतर बनाने में मदद करें"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "帮助改进 Voyager"
+            "value" : "帮助改进 Argonaut"
           }
         }
       }
@@ -119856,43 +119856,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "যেসব ফ্যাক্টরের নতুন DESNZ {{year}} মান আছে সেগুলো সেটি ব্যবহার করে (Voyager ক্রলার থেকে); বাকিগুলো অন্তর্নির্মিত সারণি থেকে।"
+            "value" : "যেসব ফ্যাক্টরের নতুন DESNZ {{year}} মান আছে সেগুলো সেটি ব্যবহার করে (Argonaut ক্রলার থেকে); বাকিগুলো অন্তর্নির্মিত সারণি থেকে।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Faktoren mit einem neueren DESNZ-{{year}}-Wert nutzen diesen (aus dem Voyager-Crawler); die übrigen stammen aus der eingebauten Tabelle."
+            "value" : "Faktoren mit einem neueren DESNZ-{{year}}-Wert nutzen diesen (aus dem Argonaut-Crawler); die übrigen stammen aus der eingebauten Tabelle."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Factors with a newer DESNZ {{year}} value use it (from the Voyager crawler); the others come from the built-in table."
+            "value" : "Factors with a newer DESNZ {{year}} value use it (from the Argonaut crawler); the others come from the built-in table."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los factores con un valor DESNZ {{year}} más reciente lo usan (del rastreador de Voyager); los demás vienen de la tabla integrada."
+            "value" : "Los factores con un valor DESNZ {{year}} más reciente lo usan (del rastreador de Argonaut); los demás vienen de la tabla integrada."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les facteurs ayant une valeur DESNZ {{year}} plus récente l'utilisent (via le robot d'exploration Voyager) ; les autres viennent de la table intégrée."
+            "value" : "Les facteurs ayant une valeur DESNZ {{year}} plus récente l'utilisent (via le robot d'exploration Argonaut) ; les autres viennent de la table intégrée."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "जिन फ़ैक्टरों का नया DESNZ {{year}} मान है, वे उसे इस्तेमाल करते हैं (Voyager क्रॉलर से); बाकी अंतर्निहित तालिका से हैं।"
+            "value" : "जिन फ़ैक्टरों का नया DESNZ {{year}} मान है, वे उसे इस्तेमाल करते हैं (Argonaut क्रॉलर से); बाकी अंतर्निहित तालिका से हैं।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "有较新 DESNZ {{year}} 数值的因子采用该数值（来自 Voyager 爬虫）；其余来自内置表。"
+            "value" : "有较新 DESNZ {{year}} 数值的因子采用该数值（来自 Argonaut 爬虫）；其余来自内置表。"
           }
         }
       }
@@ -122206,43 +122206,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager ক্রলার থেকে নতুন সরকারি তথ্য অন্তর্ভুক্ত:"
+            "value" : "Argonaut ক্রলার থেকে নতুন সরকারি তথ্য অন্তর্ভুক্ত:"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enthält neuere amtliche Daten aus dem Voyager-Crawler:"
+            "value" : "Enthält neuere amtliche Daten aus dem Argonaut-Crawler:"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Includes newer official data from the Voyager crawler:"
+            "value" : "Includes newer official data from the Argonaut crawler:"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Incluye datos oficiales más recientes del rastreador de Voyager:"
+            "value" : "Incluye datos oficiales más recientes del rastreador de Argonaut:"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inclut des données officielles plus récentes du robot d'exploration Voyager :"
+            "value" : "Inclut des données officielles plus récentes du robot d'exploration Argonaut :"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager क्रॉलर से नया आधिकारिक डेटा शामिल है:"
+            "value" : "Argonaut क्रॉलर से नया आधिकारिक डेटा शामिल है:"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "包含来自 Voyager 爬虫的较新官方数据："
+            "value" : "包含来自 Argonaut 爬虫的较新官方数据："
           }
         }
       }
@@ -138009,43 +138009,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager দিয়ে আমি {{amount}} দামের পতন ধরেছি"
+            "value" : "Argonaut দিয়ে আমি {{amount}} দামের পতন ধরেছি"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ich habe mit Voyager Preissenkungen von {{amount}} erkannt"
+            "value" : "Ich habe mit Argonaut Preissenkungen von {{amount}} erkannt"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I caught {{amount}} in price drops with Voyager"
+            "value" : "I caught {{amount}} in price drops with Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "He detectado {{amount}} en bajadas de precio con Voyager"
+            "value" : "He detectado {{amount}} en bajadas de precio con Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "J’ai repéré {{amount}} de baisses de prix avec Voyager"
+            "value" : "J’ai repéré {{amount}} de baisses de prix avec Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "मैंने Voyager के साथ {{amount}} की कीमत गिरावट पकड़ी"
+            "value" : "मैंने Argonaut के साथ {{amount}} की कीमत गिरावट पकड़ी"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我用 Voyager 捕捉到了 {{amount}} 的降价"
+            "value" : "我用 Argonaut 捕捉到了 {{amount}} 的降价"
           }
         }
       }
@@ -138056,43 +138056,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager দিয়ে আমি দামের পতন ধরেছি"
+            "value" : "Argonaut দিয়ে আমি দামের পতন ধরেছি"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ich habe mit Voyager Preissenkungen erkannt"
+            "value" : "Ich habe mit Argonaut Preissenkungen erkannt"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I caught price drops with Voyager"
+            "value" : "I caught price drops with Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "He detectado bajadas de precio con Voyager"
+            "value" : "He detectado bajadas de precio con Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "J’ai repéré des baisses de prix avec Voyager"
+            "value" : "J’ai repéré des baisses de prix avec Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "मैंने Voyager के साथ कीमत गिरावट पकड़ी"
+            "value" : "मैंने Argonaut के साथ कीमत गिरावट पकड़ी"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我用 Voyager 捕捉到了降价"
+            "value" : "我用 Argonaut 捕捉到了降价"
           }
         }
       }
@@ -142747,43 +142747,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
+            "value" : "Argonaut-এ পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wir konnten Voyager nicht erreichen. Prüfe deine Verbindung und versuche es erneut."
+            "value" : "Wir konnten Argonaut nicht erreichen. Prüfe deine Verbindung und versuche es erneut."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "We couldn't reach Voyager. Check your connection and try again."
+            "value" : "We couldn't reach Argonaut. Check your connection and try again."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No pudimos conectar con Voyager. Revisa tu conexión e inténtalo de nuevo."
+            "value" : "No pudimos conectar con Argonaut. Revisa tu conexión e inténtalo de nuevo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Impossible de joindre Voyager. Vérifiez votre connexion et réessayez."
+            "value" : "Impossible de joindre Argonaut. Vérifiez votre connexion et réessayez."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "हम Voyager तक नहीं पहुँच सके। अपना कनेक्शन जाँचें और फिर कोशिश करें।"
+            "value" : "हम Argonaut तक नहीं पहुँच सके। अपना कनेक्शन जाँचें और फिर कोशिश करें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法连接到 Voyager。请检查网络后重试。"
+            "value" : "无法连接到 Argonaut。请检查网络后重试。"
           }
         }
       }
@@ -164539,43 +164539,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "এই ডিভাইসসহ সব ডিভাইসে Voyager থেকে সাইন আউট করুন।"
+            "value" : "এই ডিভাইসসহ সব ডিভাইসে Argonaut থেকে সাইন আউট করুন।"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Melde dich auf allen Geräten bei Voyager ab, auch auf diesem."
+            "value" : "Melde dich auf allen Geräten bei Argonaut ab, auch auf diesem."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sign out of Voyager on every device, including this one."
+            "value" : "Sign out of Argonaut on every device, including this one."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cierra la sesión de Voyager en todos los dispositivos, incluido este."
+            "value" : "Cierra la sesión de Argonaut en todos los dispositivos, incluido este."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Déconnectez-vous de Voyager sur tous les appareils, y compris celui-ci."
+            "value" : "Déconnectez-vous de Argonaut sur tous les appareils, y compris celui-ci."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "इस डिवाइस सहित सभी डिवाइस पर Voyager से साइन-आउट करें।"
+            "value" : "इस डिवाइस सहित सभी डिवाइस पर Argonaut से साइन-आउट करें।"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在所有设备（包括当前设备）上退出 Voyager。"
+            "value" : "在所有设备（包括当前设备）上退出 Argonaut。"
           }
         }
       }
@@ -169145,43 +169145,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ আমার ভ্রমণ প্ল্যান"
+            "value" : "Argonaut-এ আমার ভ্রমণ প্ল্যান"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mein Reiseplan auf Voyager"
+            "value" : "Mein Reiseplan auf Argonaut"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "My trip plan on Voyager"
+            "value" : "My trip plan on Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mi plan de viaje en Voyager"
+            "value" : "Mi plan de viaje en Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mon plan de voyage sur Voyager"
+            "value" : "Mon plan de voyage sur Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager पर मेरा यात्रा प्लान"
+            "value" : "Argonaut पर मेरा यात्रा प्लान"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我在 Voyager 上的旅行计划"
+            "value" : "我在 Argonaut 上的旅行计划"
           }
         }
       }
@@ -169192,43 +169192,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ আমার কুইজের ফলাফল"
+            "value" : "Argonaut-এ আমার কুইজের ফলাফল"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mein Quiz-Ergebnis auf Voyager"
+            "value" : "Mein Quiz-Ergebnis auf Argonaut"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "My quiz result on Voyager"
+            "value" : "My quiz result on Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mi resultado del quiz en Voyager"
+            "value" : "Mi resultado del quiz en Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mon résultat de quiz sur Voyager"
+            "value" : "Mon résultat de quiz sur Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager पर मेरा क्विज़ रिज़ल्ट"
+            "value" : "Argonaut पर मेरा क्विज़ रिज़ल्ट"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我在 Voyager 上的测验结果"
+            "value" : "我在 Argonaut 上的测验结果"
           }
         }
       }
@@ -169239,43 +169239,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ আমার ভ্রমণের রিক্যাপ"
+            "value" : "Argonaut-এ আমার ভ্রমণের রিক্যাপ"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mein Reiserückblick auf Voyager"
+            "value" : "Mein Reiserückblick auf Argonaut"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "My trip recap on Voyager"
+            "value" : "My trip recap on Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El resumen de mi viaje en Voyager"
+            "value" : "El resumen de mi viaje en Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le récap de mon voyage sur Voyager"
+            "value" : "Le récap de mon voyage sur Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager पर मेरी यात्रा का रीकैप"
+            "value" : "Argonaut पर मेरी यात्रा का रीकैप"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我在 Voyager 上的旅行回顾"
+            "value" : "我在 Argonaut 上的旅行回顾"
           }
         }
       }
@@ -169286,43 +169286,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager দিয়ে ধরা দামের পতন"
+            "value" : "Argonaut দিয়ে ধরা দামের পতন"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preisrückgänge, die ich mit Voyager erwischt habe"
+            "value" : "Preisrückgänge, die ich mit Argonaut erwischt habe"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Price drops I caught with Voyager"
+            "value" : "Price drops I caught with Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bajadas de precio que cacé con Voyager"
+            "value" : "Bajadas de precio que cacé con Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les baisses de prix repérées avec Voyager"
+            "value" : "Les baisses de prix repérées avec Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager से पकड़ी गई कीमतों की गिरावट"
+            "value" : "Argonaut से पकड़ी गई कीमतों की गिरावट"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我用 Voyager 抓到的降价"
+            "value" : "我用 Argonaut 抓到的降价"
           }
         }
       }
@@ -169333,43 +169333,43 @@
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager-এ আমার ভ্রমণের অবস্থা"
+            "value" : "Argonaut-এ আমার ভ্রমণের অবস্থা"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Stand meiner Reise auf Voyager"
+            "value" : "Der Stand meiner Reise auf Argonaut"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "My trip status on Voyager"
+            "value" : "My trip status on Argonaut"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El estado de mi viaje en Voyager"
+            "value" : "El estado de mi viaje en Argonaut"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'état de mon voyage sur Voyager"
+            "value" : "L'état de mon voyage sur Argonaut"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyager पर मेरी यात्रा की स्थिति"
+            "value" : "Argonaut पर मेरी यात्रा की स्थिति"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我在 Voyager 上的旅行动态"
+            "value" : "我在 Argonaut 上的旅行动态"
           }
         }
       }

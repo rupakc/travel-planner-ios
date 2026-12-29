@@ -31,7 +31,7 @@ struct SidebarShell: View {
                 row(.tab(.alerts))
                 row(.tab(.you))
             }
-            .navigationTitle(Text(verbatim: "Voyager"))
+            .navigationTitle(Text(verbatim: "Argonaut"))
             .accessibilityIdentifier("shell.sidebar")
         } content: {
             TabRoot(env: env, router: router, tab: router.selectedTab, showsModePicker: false)

@@ -165,7 +165,7 @@ def test_info_plist_from_mobile_namespace():
     plist, found = gen_catalog.info_plist(result)
     assert found
     strings = plist["strings"]
-    assert strings["CFBundleDisplayName"]["localizations"]["de"]["stringUnit"]["value"] == "Voyager"
+    assert strings["CFBundleDisplayName"]["localizations"]["de"]["stringUnit"]["value"] == "Argonaut"
     en = strings["NSLocationWhenInUseUsageDescription"]["localizations"]["en"]["stringUnit"]["value"]
     assert en == result.catalog["en"]["mobile:infoPlist.location"].value
 
